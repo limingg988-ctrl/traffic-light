@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "181702310453",
+    "project_id": "traffic-light-data",
+    "storage_bucket": "traffic-light-data.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:181702310453:android:b94bd39ead47b092cd0f7c",
+        "android_client_info": {
+          "package_name": "com.example.signal_sync_commute"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUxjVUkhAzU0E7AGrDd-CAsvLU2c0VvUM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

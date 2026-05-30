@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "traffic-light-data",
+          "appId": "1:181702310453:android:b94bd39ead47b092cd0f7c",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "traffic-light-data",
+          "configurations": {
+            "android": "1:181702310453:android:b94bd39ead47b092cd0f7c",
+            "ios": "1:181702310453:ios:5f1e85a2bb99c8bdcd0f7c",
+            "macos": "1:181702310453:ios:5f1e85a2bb99c8bdcd0f7c",
+            "web": "1:181702310453:web:bd3d825089b8e2bacd0f7c",
+            "windows": "1:181702310453:web:88759d18b5c72b09cd0f7c"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
